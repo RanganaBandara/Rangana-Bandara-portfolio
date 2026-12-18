@@ -628,6 +628,94 @@ section, .section {
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
+.skills-group-title {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ff7a00;
+  margin-bottom: 1rem;
+  padding-left: 0.65rem;
+  border-left: 3px solid #ff7a00;
+}
+
+.skill-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: rgba(255, 122, 0, 0.12);
+  border: 1px solid rgba(255, 122, 0, 0.45);
+  color: #ff9a3c;
+  font-family: monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.skills-group-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ff7a00;
+  margin-bottom: 1rem;
+  padding-left: 0.65rem;
+  border-left: 3px solid #ff7a00;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+}
+
+.skill-item {
+  width: 100%;
+  max-width: 165px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 1rem 0.65rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.skill-item span:last-child {
+  font-size: 0.78rem;
+  line-height: 1.25;
+  text-align: center;
+  color: #e6e6e6;
+}
+
+.skill-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: rgba(255, 122, 0, 0.14);
+  border: 1px solid rgba(255, 122, 0, 0.45);
+  color: #ff9a3c;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.skill-icon-invert {
+  filter: invert(1) brightness(0.95);
+}
+
+.skill-icon-plate {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 10px;
+  padding: 6px;
+}
 
 /* Legacy progress bars hidden */
 .skills .progress { display: none; }
@@ -1463,3 +1551,4 @@ iframe {
 
 /* Portfolio details */
 .portfolio-details-title { color: var(--orange-hot) !important; }
+
